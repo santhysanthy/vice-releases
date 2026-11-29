@@ -1,1 +1,1 @@
-OFF Proyecto Vice está desactivado por ahora. Vuelve a intentarlo más tarde.
+ON
