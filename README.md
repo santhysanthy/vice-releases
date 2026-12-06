@@ -1,3 +1,5 @@
+> **Este enlace ya no se actualiza.** Proyecto Vice está ahora en https://github.com/santhysanthy/vice-descargas/releases/latest
+
 # Proyecto Vice · descargas
 
 Launcher para Windows de un juego de Xbox Series con
